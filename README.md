@@ -90,11 +90,7 @@ All API endpoints can be tested using **Postman**.
 
 ## ⚙️ How to Run the Project
 
-1. Clone this repository:
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
+1. Clone this repository.
 
 2. Open the project in IntelliJ IDEA or another Java IDE.
 
